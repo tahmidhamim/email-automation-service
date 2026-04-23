@@ -134,3 +134,7 @@ src/
 ## 📄 License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## 🔴 Live App
+
+The app is live in this [link](https://email-automation-service-ir3a.onrender.com) for serving webhook and other APIs. You will get an automated reply in the following email: <8e070fd91155170b3039@cloudmailin.net>.
